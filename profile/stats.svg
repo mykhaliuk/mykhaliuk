@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Volodymyr Mykhaliuk&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 3, Total Commits  (2026) : 1457, Total PRs: 1080, Total PRs Merged: 1010, Merged PRs Percentage: 93.52, Total PRs Reviewed: 405, Total Issues: 239, Total Discussions Started: 4, Total Discussions Answered: 0, Contributed to (last year): 16</desc>
+        <desc id="descId">Total Stars Earned: 3, Total Commits  (2026) : 1459, Total PRs: 1080, Total PRs Merged: 1010, Merged PRs Percentage: 93.52, Total PRs Reviewed: 405, Total Issues: 239, Total Discussions Started: 4, Total Discussions Answered: 0, Contributed to (last year): 16</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 88.90498017173765;
+        stroke-dashoffset: 88.90090263691131;
       }
     }
   
